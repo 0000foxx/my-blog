@@ -1,10 +1,106 @@
 baseURL = 'https://0000foxx.github.io/my-blog/'
 languageCode = 'zh-tw'
-title = 'MyBlog'
+title = 'Docs here'
 theme = 'PaperMod'
 
+# 啟用搜尋
+[outputs]
+  home = ["HTML", "RSS", "JSON"]
+
+# 選單
+[menu]
+  [[menu.main]]
+    name = "搜尋"
+    url = "/search/"
+    weight = 30
+
+  [[menu.main]]
+    name = "文章"
+    url = "/posts/"
+    weight = 20
+  
+  [[menu.main]]
+    name = "標籤"
+    url = "/tags/"
+    weight = 40
+  
+  [[menu.main]]
+    name = "分類"
+    url = "/categories/"
+    weight = 50
+  
+  [[menu.main]]
+    name = "關於"
+    url = "/about/"
+    weight = 60
+
 [params]
+  # 基本設定
   defaultTheme = "auto"
   ShowReadingTime = true
+  ShowWordCount = true
   ShowCodeCopyButtons = true
   ShowToc = true
+  ShowBreadCrumbs = true
+  ShowPostNavLinks = true
+  ShowSummary = true
+  ShowLastMod = true
+  
+  # 分享和社交
+  ShowShareButtons = true
+  ShareButtons = ["twitter", "facebook", "linkedin"]
+  
+  # 首頁模式（二選一）
+  # 選項 A：Profile Mode（個人簡介風格）
+  #[params.profileMode]
+ #  enabled = true
+ #  title = "WritingFoxx"
+ #  subtitle = "軟體開發工程師 | 技術分享"
+   # imageUrl = "/images/avatar.jpg"
+   # imageWidth = 150
+   # imageHeight = 150
+    
+#    [[params.profileMode.buttons]]
+#      name = "文章"
+#      url = "/posts"
+    
+#    [[params.profileMode.buttons]]
+#      name = "關於我"
+#      url = "/about"
+  
+  # 選項 B：Home Info Mode（傳統部落格風格）
+#   [params.homeInfoParams]
+#     Title = "歡迎來到 WritingFoxx 📝"
+#     Content = "分享軟體開發經驗與技術筆記"
+  
+  # 社交連結
+#  [[params.socialIcons]]
+#    name = "github"
+#    url = "https://github.com/0000foxx"
+  
+#  [[params.socialIcons]]
+#    name = "email"
+#    url = "mailto:0000foxx@email.com"
+  
+#  [[params.socialIcons]]
+#    name = "rss"
+#    url = "/index.xml"
+  
+  # 搜尋設定
+  [params.fuseOpts]
+    isCaseSensitive = false
+    shouldSort = true
+    location = 0
+    distance = 1000
+    threshold = 0.4
+    minMatchCharLength = 0
+    keys = ["title", "permalink", "summary", "content"]
+
+# 程式碼高亮
+[markup]
+  [markup.highlight]
+    style = "monokai"
+    lineNos = false
+    lineNumbersInTable = true
+
+
