@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
-    <title>MyBlog</title>
+    <title>Docs here</title>
     <link>http://localhost:1313/my-blog/</link>
-    <description>Recent content on MyBlog</description>
+    <description>Recent content on Docs here</description>
     <generator>Hugo -- 0.151.0</generator>
     <language>zh-tw</language>
     <lastBuildDate>Mon, 06 Oct 2025 13:04:17 +0800</lastBuildDate>
@@ -27,6 +27,20 @@
 &lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    print(&lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#34;Hello, Hugo!&amp;#34;&lt;/span&gt;)
 &lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    print(&lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#34;部落格架設成功！&amp;#34;&lt;/span&gt;)
 &lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;</description>
+    </item>
+    <item>
+      <title>關於我</title>
+      <link>http://localhost:1313/my-blog/about/</link>
+      <pubDate>Mon, 06 Oct 2025 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/my-blog/about/</guid>
+      <description>&lt;h2 id=&#34;軟體開發工作者專注於持續學習與分享&#34;&gt;軟體開發工作者，專注於持續學習與分享。&lt;/h2&gt;
+&lt;h2 id=&#34;如果有任何問題或想法歡迎透過以下方式聯繫&#34;&gt;如果有任何問題或想法，歡迎透過以下方式聯繫：&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Email: &lt;a href=&#34;mailto:0000foxx@gmail.com&#34;&gt;0000foxx@gmail.com&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;GitHub: &lt;a href=&#34;https://github.com/0000foxx&#34;&gt;0000foxx&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;hr&gt;
+&lt;p&gt;&lt;em&gt;持續學習，持續分享&lt;/em&gt;&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
